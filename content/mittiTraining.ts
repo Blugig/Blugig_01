@@ -1,7 +1,7 @@
 export const mittiTrainingMeta = {
-  title: "Mitti Training for Teams: Role-Based, Hands-On | Avantra",
+  title: "Mitti Training and Courses for Your Team | Avantra",
   description:
-    "Hands-on Mitti (by SafetyCulture) training from Avantra. We train your inspectors, supervisors and admins on your own templates. Book a 30-minute call.",
+    "Need Mitti training or courses for your team? Avantra trains inspectors, supervisors and admins on your own templates, not a generic demo. Book a call.",
   path: "/mitti-training",
 } as const;
 

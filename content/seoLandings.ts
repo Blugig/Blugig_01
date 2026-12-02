@@ -31,9 +31,9 @@ const adoption = "[when adoption stalls](/blog/mitti-adoption-stalls-get-teams-u
 
 export const templateSetup: SeoLandingPage = {
   path: "/mitti-template-setup",
-  title: "Template Setup | Avantra",
+  title: "Mitti Template Setup for Inspection Checklists | Avantra",
   description:
-    "Avantra sets up Mitti templates and checklists for teams that used SafetyCulture or iAuditor. One shared form, tested on a real shift.",
+    "Avantra sets up Mitti templates and checklists from your paper forms or old SafetyCulture and iAuditor versions. One shared form, tested on a real shift.",
   crumb: "Template setup",
   h1Lead: "Mitti template",
   h1Accent: "and checklist setup",
