@@ -10,9 +10,9 @@ import { integrations } from "@/content/home";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Connect Mitti to ERP, ITSM and HR Systems | Avantra",
+  title: "Integrate Mitti with ERP, ITSM and HR Systems | Avantra",
   description:
-    "Mitti experts connect Mitti by SafetyCulture to SAP, ServiceNow, Salesforce, and HR tools with Workato, so a finding can open a ticket or work order on its own.",
+    "Can you integrate Mitti (by SafetyCulture) with your ERP? Yes. Avantra connects Mitti to SAP, ServiceNow, Salesforce, and HR tools with Workato.",
   path: "/integrations",
 });
 
